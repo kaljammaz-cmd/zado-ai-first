@@ -1,0 +1,20 @@
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-error.log
+pnpm-debug.log
+
+# Expo / React Native
+.expo/
+**/.expo/
+.expo-shared/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# Env
+.env
+.env.*
